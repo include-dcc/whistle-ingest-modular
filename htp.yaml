@@ -119,7 +119,7 @@ dataset:
   # File manifest is the name for referencing datafile manifests if harmonized data exists!
   # If using file_manifest, use the "harmonized" projection, too!
   file_manifest:
-    filename: data/tables/HTP/HTP_all_datafile_manifest_2026-10-12.csv # All HTP datafiles including HTP 2024 X01
+    filename: data/tables/HTP/htp_all_datafiles_03_12_2026.csv # All HTP datafiles including HTP 2024 X01
     data_dictionary:
       filename: data/dd/datafile.csv
     # group_by: File S3 Location
