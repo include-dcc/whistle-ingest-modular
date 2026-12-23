@@ -43,7 +43,7 @@ def DatasetMetadataObservation(study, dataset) {
     component[]: BuildMetadataComponent("Study Code", "code", HarmonizeMappedFirst(dataset.study_code, "Study Code"))
     component[]: BuildMetadataComponent("Dataset Name", "string", dataset.dataset_name);
     component[]: BuildMetadataComponent("Dataset Description", "string", dataset.dataset_description)
-    // component[]: BuildMetadataComponent("Expected Number of Participants", "integer", dataset.expected_number_of_participants);
+    component[]: BuildMetadataComponent("Expected Number of Participants", "integer", dataset.expected_number_of_participants);
     // component[]: BuildMetadataComponent("Expected Number of Files", "integer", dataset.expected_number_of_files);
 
     component[]: BuildMetadataComponent("Data Collection Start Year", "string", dataset.data_collection_start_year);

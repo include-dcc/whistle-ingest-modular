@@ -16,8 +16,10 @@ Co-occurring Conditions,Co-occurring Conditions,datafile,Data Type,Data Type,Co-
 Demographic,Demographic,datafile,Data Type,Data Type,Demographic,Demographic,https://includedcc.org/fhir/code-systems/data_types,
 Dictionary,Dictionary,datafile,Data Type,Data Type,Dictionary,Dictionary,https://includedcc.org/fhir/code-systems/data_types,
 Familial Relationships Report,Familial Relationships Report,datafile,Data Type,Data Type,Peddy-Family-Sex,Peddy - Family/Sex,https://includedcc.org/fhir/code-systems/data_types,
+Familial Relationship,Familial Relationship,datafile,Data Type,Data Type,Peddy-Family-Sex,Peddy - Family/Sex,https://includedcc.org/fhir/code-systems/data_types,
 Gene Expression,Gene Expression,datafile,Data Type,Data Type,Gene-Expression-Quantifications,Gene Expression Quantifications,https://includedcc.org/fhir/code-systems/data_types,
 Gene Expression Quantification,Gene Expression Quantification,datafile,Data Type,Data Type,Gene-Expression-Quantifications,Gene Expression Quantifications,https://includedcc.org/fhir/code-systems/data_types,
+Gene Expression Quantifications,Gene Expression Quantifications,datafile,Data Type,Data Type,Gene-Expression-Quantifications,Gene Expression Quantifications,https://includedcc.org/fhir/code-systems/data_types,
 Gene expression quantifications,Gene expression quantifications,datafile,Data Type,Data Type,Gene-Expression-Quantifications,Gene Expression Quantifications,https://includedcc.org/fhir/code-systems/data_types,
 Gene Fusions,Gene Fusions,datafile,Data Type,Data Type,Gene-Fusions,Gene Fusions,https://includedcc.org/fhir/code-systems/data_types,
 Genome Aligned Read,Genome Aligned Read,datafile,Data Type,Data Type,Aligned-Reads,Aligned Reads,https://includedcc.org/fhir/code-systems/data_types,
@@ -46,6 +48,10 @@ snATAC-seq,snATAC-seq,datafile,Experimental Strategy,Experimental Strategy,snATA
 snRNA-seq,snRNA-seq,datafile,Experimental Strategy,Experimental Strategy,snRNA-seq,snRNA-seq,https://includedcc.org/fhir/code-systems/experimental_strategies
 Stratification/cohort/randomization variables,Stratification/cohort/randomization variables,datafile,Data Type,Data Type,Stratification/cohort/randomization variables,Stratification/cohort/randomization variables,https://includedcc.org/fhir/code-systems/data_types,
 TCRseq,TCRseq,datafile,Experimental Strategy,Experimental Strategy,TCRseq,TCRseq,https://includedcc.org/fhir/code-systems/experimental_strategies,
+Targeted Proteomics,Targeted Proteomics,datafile,Experimental Strategy,Experimental Strategy,targeted-proteomics,Targeted Proteomics,https://includedcc.org/fhir/code-systems/experimental_strategies,
+Mass Spec Metabolomics,Mass Spec Metabolomics,datafile,Experimental Strategy,Experimental Strategy,mass-spec-metabolomics,Mass Spec Metabolomics,https://includedcc.org/fhir/code-systems/experimental_strategies,
+Mass Spec Metabolomics (Untargeted),Mass Spec Metabolomics (Untargeted),datafile,Experimental Strategy,Experimental Strategy,mass-spec-metabolomics-untargeted,Mass Spec Metabolomics (Untargeted),https://includedcc.org/fhir/code-systems/experimental_strategies,
+Mass Spec Metabolomics (Targeted),Mass Spec Metabolomics (Targeted),datafile,Experimental Strategy,Experimental Strategy,mass-spec-metabolomics-targeted,Mass Spec Metabolomics (Targeted),https://includedcc.org/fhir/code-systems/experimental_strategies,
 Unaligned reads,Unaligned reads,datafile,Data Type,Data Type,Unaligned-Reads,Unaligned Reads,https://includedcc.org/fhir/code-systems/data_types,
 Unaligned Reads,Unaligned Reads,datafile,Data Type,Data Type,Unaligned-Reads,Unaligned Reads,https://includedcc.org/fhir/code-systems/data_types,
 Variant Calls,Variant Calls,datafile,Data Type,Data Type,Variant-Calls,Variant Calls,https://includedcc.org/fhir/code-systems/data_types,
@@ -68,3 +74,5 @@ RNAseq Alignment Metrics,RNAseq Alignment Metrics,datafile,Data Type,Data Type,R
 Relatedness QC Metrics,Relatedness QC Metrics,datafile,Data Type,Data Type,Relatedness QC Metrics,Relatedness QC Metrics,https://includedcc.org/fhir/code-systems/data_types
 Splice Junction,Splice Junction,datafile,Data Type,Data Type,Splice Junction,Splice Junction,https://includedcc.org/fhir/code-systems/data_types
 Variant Calling Metrics,Variant Calling Metrics,datafile,Data Type,Data Type,Variant Calling Metrics,Variant Calling Metrics,https://includedcc.org/fhir/code-systems/data_types
+Preprocessed protein relative abundance,Preprocessed protein relative abundance,datafile,Data Type,Data Type,Preprocessed protein relative abundance,Preprocessed protein relative abundance,https://includedcc.org/fhir/code-systems/data_types
+Preprocessed metabolite relative abundance,Preprocessed metabolite relative abundance,datafile,Data Type,Data Type,Preprocessed metabolite relative abundance,Preprocessed metabolite relative abundance,https://includedcc.org/fhir/code-systems/data_types
